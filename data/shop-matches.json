@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T16:56:55.830Z",
+ "updated": "2026-12-01T23:54:41.622Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
-   "products": 32
+   "products": 30
   },
   "Nativo": {
    "ok": true,
@@ -23,19 +23,19 @@
   },
   "19grams": {
    "ok": true,
-   "products": 152
+   "products": 151
   },
   "Higher Coffee Roastery": {
    "ok": true,
-   "products": 35
+   "products": 34
   },
   "CULTD Coffee Unlimited": {
    "ok": true,
-   "products": 88
+   "products": 87
   },
   "The Barn": {
    "ok": true,
-   "products": 109
+   "products": 107
   },
   "Five Elephant": {
    "ok": true,
@@ -59,7 +59,7 @@
   },
   "Elbgold": {
    "ok": true,
-   "products": 55
+   "products": 56
   },
   "Hoppenworth & Ploch": {
    "ok": true,
@@ -67,7 +67,7 @@
   },
   "Roast Market": {
    "ok": true,
-   "products": 3585
+   "products": 3593
   },
   "Honest & Rare": {
    "ok": true,
@@ -76,6 +76,15 @@
  },
  "matches": {
   "ethiopia-natural-guji-yirgacheffe": [
+   {
+    "store": "DAK Coffee Roasters",
+    "city": "Amsterdam",
+    "favorite": true,
+    "title": "Blackberry Dust 2.0",
+    "roaster": "",
+    "url": "https://www.dakcoffeeroasters.com/product/blackberry-dust-2-0/",
+    "price": 17.9
+   },
    {
     "store": "DAK Coffee Roasters",
     "city": "Amsterdam",
@@ -101,7 +110,7 @@
     "title": "Gatta Anaerobic Washed - Äthiopien Filter",
     "roaster": "",
     "url": "https://19grams.coffee/products/gatta-anaerobic-washed-athiopien-filter",
-    "price": 41
+    "price": 40
    },
    {
     "store": "The Barn",
@@ -110,7 +119,7 @@
     "title": "SHANTAWENE NATURAL",
     "roaster": "",
     "url": "https://www.thebarn.de/products/shantawene-natural",
-    "price": 17.75
+    "price": 20.9
    },
    {
     "store": "The Barn",
@@ -119,7 +128,7 @@
     "title": "INKU",
     "roaster": "",
     "url": "https://www.thebarn.de/products/inku",
-    "price": 15.22
+    "price": 17.9
    },
    {
     "store": "Five Elephant",
@@ -157,7 +166,7 @@
     "title": "BISHAN WATE",
     "roaster": "",
     "url": "https://www.thebarn.de/products/bishan-wate",
-    "price": 13.8
+    "price": 18.4
    },
    {
     "store": "Five Elephant",
@@ -213,7 +222,7 @@
     "title": "GATOMBOYA AA",
     "roaster": "",
     "url": "https://www.thebarn.de/products/gatomboya-aa",
-    "price": 13.09
+    "price": 15.4
    },
    {
     "store": "Five Elephant",
@@ -320,10 +329,10 @@
     "store": "19grams",
     "city": "Berlin",
     "favorite": false,
-    "title": "El Vergel - Kolumbien Espresso",
+    "title": "Endless Summer - Classic Espresso",
     "roaster": "",
-    "url": "https://19grams.coffee/products/el-vergel-kolumbien-espresso",
-    "price": 18
+    "url": "https://19grams.coffee/products/endless-summer-classic-espresso",
+    "price": 12
    },
    {
     "store": "CULTD Coffee Unlimited",
@@ -359,7 +368,7 @@
     "title": "GUAVA BANANA",
     "roaster": "",
     "url": "https://www.thebarn.de/products/guava-banana",
-    "price": 18.62
+    "price": 21.9
    },
    {
     "store": "Five Elephant",
@@ -418,15 +427,6 @@
   ],
   "colombia-pink-bourbon": [],
   "brazil-natural-cerrado-mogiana": [
-   {
-    "store": "DAK Coffee Roasters",
-    "city": "Amsterdam",
-    "favorite": true,
-    "title": "Choco Nuts",
-    "roaster": "",
-    "url": "https://www.dakcoffeeroasters.com/product/choco-nuts/",
-    "price": 17.8
-   },
    {
     "store": "Bunca",
     "city": "",
@@ -506,7 +506,7 @@
     "title": "SUNDROP PEABERRY",
     "roaster": "",
     "url": "https://www.thebarn.de/products/sundrop-peaberry",
-    "price": 13.52
+    "price": 15.9
    },
    {
     "store": "Hoppenworth & Ploch",
@@ -515,7 +515,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.43
+    "price": 15.39
    },
    {
     "store": "Roast Market",
@@ -625,7 +625,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.43
+    "price": 15.39
    },
    {
     "store": "Roast Market",
@@ -722,7 +722,7 @@
     "title": "KARANA",
     "roaster": "",
     "url": "https://www.thebarn.de/products/karana",
-    "price": 13.94
+    "price": 16.4
    },
    {
     "store": "Roast Market",
@@ -760,7 +760,7 @@
     "title": "LOS PIRINEOS ANAEROBIC",
     "roaster": "",
     "url": "https://www.thebarn.de/products/los-pirineos-anaerobic",
-    "price": 16.07
+    "price": 18.9
    },
    {
     "store": "Five Elephant",
@@ -773,15 +773,6 @@
    }
   ],
   "peru-or-honduras-washed": [
-   {
-    "store": "DAK Coffee Roasters",
-    "city": "Amsterdam",
-    "favorite": true,
-    "title": "Hazel Nuts",
-    "roaster": "",
-    "url": "https://www.dakcoffeeroasters.com/product/hazel-nuts/",
-    "price": 16
-   },
    {
     "store": "Nativo",
     "city": "Frankfurt",
@@ -852,7 +843,7 @@
     "title": "LOS CASERIOS",
     "roaster": "",
     "url": "https://www.thebarn.de/products/los-pirineos-bourbon-copy",
-    "price": 13.94
+    "price": 16.4
    },
    {
     "store": "The Barn",
@@ -861,7 +852,7 @@
     "title": "CABALLERO BLACK EDITION",
     "roaster": "",
     "url": "https://www.thebarn.de/products/caballero-black-edition",
-    "price": 13.13
+    "price": 17.5
    },
    {
     "store": "Roast Market",
