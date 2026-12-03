@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:54:41.622Z",
+ "updated": "2026-12-03T05:02:53.819Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
@@ -19,15 +19,15 @@
   },
   "Bonanza Coffee": {
    "ok": true,
-   "products": 15
+   "products": 16
   },
   "19grams": {
    "ok": true,
-   "products": 151
+   "products": 150
   },
   "Higher Coffee Roastery": {
    "ok": true,
-   "products": 34
+   "products": 36
   },
   "CULTD Coffee Unlimited": {
    "ok": true,
@@ -39,7 +39,7 @@
   },
   "Five Elephant": {
    "ok": true,
-   "products": 118
+   "products": 117
   },
   "Public Coffee Roasters": {
    "ok": true,
@@ -63,11 +63,11 @@
   },
   "Hoppenworth & Ploch": {
    "ok": true,
-   "products": 50
+   "products": 49
   },
   "Roast Market": {
    "ok": true,
-   "products": 3593
+   "products": 3576
   },
   "Honest & Rare": {
    "ok": true,
@@ -176,18 +176,18 @@
     "roaster": "",
     "url": "https://fiveelephant.com/products/ethiopia-tadese-teko-holiday-filter",
     "price": 17.66
-   },
-   {
-    "store": "Five Elephant",
-    "city": "Berlin",
-    "favorite": false,
-    "title": "ETHIOPIA Kello Lalesa – Filter",
-    "roaster": "",
-    "url": "https://fiveelephant.com/products/ethiopia-kelloo-lalesa",
-    "price": 19.16
    }
   ],
   "kenya-aa-washed": [
+   {
+    "store": "Bonanza Coffee",
+    "city": "Berlin",
+    "favorite": false,
+    "title": "Velvet Dusk",
+    "roaster": "",
+    "url": "https://bonanzacoffee.de/products/velvet-dusk",
+    "price": 42.6
+   },
    {
     "store": "Bonanza Coffee",
     "city": "Berlin",
@@ -228,19 +228,19 @@
     "store": "Five Elephant",
     "city": "Berlin",
     "favorite": false,
-    "title": "KENYA Gondo AA – Espresso",
+    "title": "KENYA Gondo AB – Espresso",
     "roaster": "",
-    "url": "https://fiveelephant.com/products/kenya-gondo-aa-espresso",
-    "price": 16.36
+    "url": "https://fiveelephant.com/products/kenya-gondo-ab-espresso",
+    "price": 15.89
    },
    {
     "store": "Five Elephant",
     "city": "Berlin",
     "favorite": false,
-    "title": "KENYA Gondo AB – Espresso",
+    "title": "KENYA Gondo AA – Espresso",
     "roaster": "",
-    "url": "https://fiveelephant.com/products/kenya-gondo-ab-espresso",
-    "price": 15.89
+    "url": "https://fiveelephant.com/products/kenya-gondo-aa-espresso",
+    "price": 16.36
    },
    {
     "store": "Elbgold",
@@ -515,7 +515,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.39
+    "price": 15.34
    },
    {
     "store": "Roast Market",
@@ -625,7 +625,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.39
+    "price": 15.34
    },
    {
     "store": "Roast Market",
@@ -685,6 +685,15 @@
     "roaster": "",
     "url": "https://www.dakcoffeeroasters.com/product/the-alchemist/",
     "price": 15.95
+   },
+   {
+    "store": "Bonanza Coffee",
+    "city": "Berlin",
+    "favorite": false,
+    "title": "Velvet Dusk",
+    "roaster": "",
+    "url": "https://bonanzacoffee.de/products/velvet-dusk",
+    "price": 42.6
    },
    {
     "store": "Roast Market",
