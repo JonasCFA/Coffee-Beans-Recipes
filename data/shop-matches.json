@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:02:53.819Z",
+ "updated": "2026-12-04T05:58:18.048Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "19grams": {
    "ok": true,
-   "products": 150
+   "products": 158
   },
   "Higher Coffee Roastery": {
    "ok": true,
@@ -67,7 +67,7 @@
   },
   "Roast Market": {
    "ok": true,
-   "products": 3576
+   "products": 3367
   },
   "Honest & Rare": {
    "ok": true,
@@ -401,18 +401,18 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Vee’s Organic Kolumbien 250g",
+    "title": "Public Coffee Roasters Huila 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/vee-s-organic-kolumbien-250g.html",
+    "url": "https://www.roastmarket.de/public-coffee-roasters-huila-250g-2660.html",
     "price": 9.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Vee’s Organic Kolumbien",
+    "title": "Public Coffee Roasters Huila",
     "roaster": "",
-    "url": "https://www.roastmarket.de/vee-s-organic-kolumbien.html",
+    "url": "https://www.roastmarket.de/public-coffee-roasters-huila.html",
     "price": 9.99
    },
    {
@@ -503,37 +503,37 @@
     "store": "The Barn",
     "city": "Berlin",
     "favorite": false,
+    "title": "SUNDROP",
+    "roaster": "",
+    "url": "https://www.thebarn.de/products/sundrop",
+    "price": 16.4
+   },
+   {
+    "store": "The Barn",
+    "city": "Berlin",
+    "favorite": false,
     "title": "SUNDROP PEABERRY",
     "roaster": "",
     "url": "https://www.thebarn.de/products/sundrop-peaberry",
     "price": 15.9
    },
    {
-    "store": "Hoppenworth & Ploch",
-    "city": "Frankfurt",
+    "store": "Roast Market",
+    "city": "Germany",
     "favorite": false,
-    "title": "Winterglow - Guatemala / Brasilien",
+    "title": "Wildkaffee Brasilien Capim Branco 350g",
     "roaster": "",
-    "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.34
+    "url": "https://www.roastmarket.de/wildkaffee-brasilien-capim-branco-350g.html",
+    "price": 11.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Drago Mocambo Brasilia 250g",
+    "title": "Wildkaffee Brasilien Capim Branco",
     "roaster": "",
-    "url": "https://www.roastmarket.de/mocambo-brasilia-bohnen-250g.html",
-    "price": 6.9
-   },
-   {
-    "store": "Roast Market",
-    "city": "Germany",
-    "favorite": false,
-    "title": "Caffè Corsini Brasil Santos 250g",
-    "roaster": "",
-    "url": "https://www.roastmarket.de/corsini-caffe-brasil-santos-bohnen-250g.html",
-    "price": 7.49
+    "url": "https://www.roastmarket.de/wildkaffee-brasilien-capim-branco.html",
+    "price": 11.99
    },
    {
     "store": "Honest & Rare",
@@ -619,30 +619,21 @@
     "price": 12.9
    },
    {
-    "store": "Hoppenworth & Ploch",
-    "city": "Frankfurt",
+    "store": "Roast Market",
+    "city": "Germany",
     "favorite": false,
-    "title": "Winterglow - Guatemala / Brasilien",
+    "title": "Berliner Kaffeerösterei Guatemala Finca Ceylan Bio",
     "roaster": "",
-    "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.34
+    "url": "https://www.roastmarket.de/berliner-kaffeeroesterei-guatemala-finca-ceylan.html",
+    "price": 9.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Caffè Corsini Guatemala Huehuetenango Highland Coffee 250g",
+    "title": "Murnauer San Miguel Guatemala",
     "roaster": "",
-    "url": "https://www.roastmarket.de/caffe-corsini-guatemala-huehuetenango-highland-coffee-bohnen-250g.html",
-    "price": 8.49
-   },
-   {
-    "store": "Roast Market",
-    "city": "Germany",
-    "favorite": false,
-    "title": "Dinzler Kaffee Guatemala 250g",
-    "roaster": "",
-    "url": "https://www.roastmarket.de/dinzler-kaffee-guatemala-250g.html",
+    "url": "https://www.roastmarket.de/murnauer-san-miguel-guatemala.html",
     "price": 8.99
    },
    {
@@ -804,19 +795,10 @@
     "store": "19grams",
     "city": "Berlin",
     "favorite": false,
-    "title": "Los Planes - Honduras Espresso",
+    "title": "Finca Ecologica - Peru Rare Filter",
     "roaster": "",
-    "url": "https://19grams.coffee/products/planes-honduras-espresso",
-    "price": 18
-   },
-   {
-    "store": "19grams",
-    "city": "Berlin",
-    "favorite": false,
-    "title": "Los Planes - Honduras Filter",
-    "roaster": "",
-    "url": "https://19grams.coffee/products/planes-honduras-filter",
-    "price": 18
+    "url": "https://19grams.coffee/products/finca-ecologica-peru-rare-filter",
+    "price": 30
    },
    {
     "store": "Higher Coffee Roastery",
@@ -855,31 +837,22 @@
     "price": 16.4
    },
    {
-    "store": "The Barn",
-    "city": "Berlin",
+    "store": "Roast Market",
+    "city": "Germany",
     "favorite": false,
-    "title": "CABALLERO BLACK EDITION",
+    "title": "Speicherstadt Honduras 18 Conejo Bio Demeter Kaffee",
     "roaster": "",
-    "url": "https://www.thebarn.de/products/caballero-black-edition",
-    "price": 17.5
+    "url": "https://www.roastmarket.de/speicherstadt-honduras-18-conejo-bio-demeter-kaffee.html",
+    "price": 11.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Dinzler Espresso Peru Organico 250g",
+    "title": "Speicherstadt Honduras 18 Conejo Bio Demeter Kaffee 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/dinzler-espresso-peru-organico-250g.html",
-    "price": 9.99
-   },
-   {
-    "store": "Roast Market",
-    "city": "Germany",
-    "favorite": false,
-    "title": "Dinzler Espresso Peru Organico",
-    "roaster": "",
-    "url": "https://www.roastmarket.de/dinzler-espresso-peru-organico.html",
-    "price": 9.99
+    "url": "https://www.roastmarket.de/speicherstadt-honduras-18-conejo-bio-demeter-kaffee-250g.html",
+    "price": 11.99
    }
   ],
   "italian-style-espresso-blend": [
@@ -959,19 +932,19 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Speicherstadt Schümli Café Crème 250g",
+    "title": "Langen fairLANGEN Cafe Creme Bio 500g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/speicherstadt-schuemli-cafe-creme-bohnen-250g.html",
-    "price": 9.99
+    "url": "https://www.roastmarket.de/langen-fairlangen-cafe-creme-bio-500g.html",
+    "price": 15.49
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Speicherstadt Schümli Café Crème 500g",
+    "title": "Rösttrommel Bio Cafe Creme",
     "roaster": "",
-    "url": "https://www.roastmarket.de/speicherstadt-schuemli-cafe-creme-bohnen-500g.html",
-    "price": 19.99
+    "url": "https://www.roastmarket.de/roesttrommel-bio-cafe-creme.html",
+    "price": 35.9
    },
    {
     "store": "Honest & Rare",
