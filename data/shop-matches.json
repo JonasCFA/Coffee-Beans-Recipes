@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04T05:58:18.048Z",
+ "updated": "2026-12-05T14:23:48.382Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
-   "products": 30
+   "products": 32
   },
   "Nativo": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "Bonanza Coffee": {
    "ok": true,
-   "products": 16
+   "products": 15
   },
   "19grams": {
    "ok": true,
@@ -35,11 +35,11 @@
   },
   "The Barn": {
    "ok": true,
-   "products": 107
+   "products": 109
   },
   "Five Elephant": {
    "ok": true,
-   "products": 117
+   "products": 116
   },
   "Public Coffee Roasters": {
    "ok": true,
@@ -59,7 +59,7 @@
   },
   "Elbgold": {
    "ok": true,
-   "products": 56
+   "products": 58
   },
   "Hoppenworth & Ploch": {
    "ok": true,
@@ -67,7 +67,7 @@
   },
   "Roast Market": {
    "ok": true,
-   "products": 3367
+   "products": 3559
   },
   "Honest & Rare": {
    "ok": true,
@@ -131,15 +131,6 @@
     "price": 17.9
    },
    {
-    "store": "Five Elephant",
-    "city": "Berlin",
-    "favorite": false,
-    "title": "ETHIOPIA Esayas Beriso – Espresso",
-    "roaster": "",
-    "url": "https://fiveelephant.com/products/ethiopia-esayas-beriso-espresso",
-    "price": 19.63
-   },
-   {
     "store": "Honest & Rare",
     "city": "Germany",
     "favorite": false,
@@ -187,15 +178,6 @@
     "roaster": "",
     "url": "https://bonanzacoffee.de/products/velvet-dusk",
     "price": 42.6
-   },
-   {
-    "store": "Bonanza Coffee",
-    "city": "Berlin",
-    "favorite": false,
-    "title": "AB Kithungururu",
-    "roaster": "",
-    "url": "https://bonanzacoffee.de/products/ab-kithungururu",
-    "price": 18.9
    },
    {
     "store": "CULTD Coffee Unlimited",
@@ -255,19 +237,19 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Caffè Corsini Kenya \"AA\" Washed 250g",
+    "title": "roastmarket ORIGINS KENYA",
     "roaster": "",
-    "url": "https://www.roastmarket.de/corsini-caffe-kenya-aa-washed-bohnen-250g.html",
-    "price": 8.49
+    "url": "https://www.roastmarket.de/roastmarket-origins-kenya.html",
+    "price": 9.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "roastmarket ORIGINS KENYA 250g",
+    "title": "Coffee Annan Uganda Filter 350g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/caffe-corsini-ethiopia-harenna-250g.html",
-    "price": 9.99
+    "url": "https://www.roastmarket.de/coffee-annan-uganda-filter-350g.html",
+    "price": 15.99
    },
    {
     "store": "Honest & Rare",
@@ -401,19 +383,19 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Public Coffee Roasters Huila 250g",
+    "title": "Alrighty Kolumbien Espresso 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/public-coffee-roasters-huila-250g-2660.html",
-    "price": 9.99
+    "url": "https://www.roastmarket.de/alrighty-kolumbien-espresso-250g.html",
+    "price": 11.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Public Coffee Roasters Huila",
+    "title": "Julius Meinl Limited Edition Colombia Monteblanco 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/public-coffee-roasters-huila.html",
-    "price": 9.99
+    "url": "https://www.roastmarket.de/julius-meinl-limited-edition-colombia-monteblanco-250g.html",
+    "price": 18.99
    },
    {
     "store": "Honest & Rare",
@@ -518,22 +500,31 @@
     "price": 15.9
    },
    {
-    "store": "Roast Market",
-    "city": "Germany",
+    "store": "Hoppenworth & Ploch",
+    "city": "Frankfurt",
     "favorite": false,
-    "title": "Wildkaffee Brasilien Capim Branco 350g",
+    "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
-    "url": "https://www.roastmarket.de/wildkaffee-brasilien-capim-branco-350g.html",
-    "price": 11.99
+    "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
+    "price": 15.35
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Wildkaffee Brasilien Capim Branco",
+    "title": "SUEDHANG Prïsma 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/wildkaffee-brasilien-capim-branco.html",
-    "price": 11.99
+    "url": "https://www.roastmarket.de/suedhang-bella-vista-500g-5.html",
+    "price": 13.49
+   },
+   {
+    "store": "Roast Market",
+    "city": "Germany",
+    "favorite": false,
+    "title": "Kaffeesack Schlafsack 350g",
+    "roaster": "",
+    "url": "https://www.roastmarket.de/kaffeesack-schlafsack-350g.html",
+    "price": 13.49
    },
    {
     "store": "Honest & Rare",
@@ -619,22 +610,31 @@
     "price": 12.9
    },
    {
-    "store": "Roast Market",
-    "city": "Germany",
+    "store": "Hoppenworth & Ploch",
+    "city": "Frankfurt",
     "favorite": false,
-    "title": "Berliner Kaffeerösterei Guatemala Finca Ceylan Bio",
+    "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
-    "url": "https://www.roastmarket.de/berliner-kaffeeroesterei-guatemala-finca-ceylan.html",
-    "price": 9.99
+    "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
+    "price": 15.35
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Murnauer San Miguel Guatemala",
+    "title": "Black Hat Coffee Fortuna Espresso 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/murnauer-san-miguel-guatemala.html",
-    "price": 8.99
+    "url": "https://www.roastmarket.de/black-hat-coffee-fortuna-espresso-250g.html",
+    "price": 14.99
+   },
+   {
+    "store": "Roast Market",
+    "city": "Germany",
+    "favorite": false,
+    "title": "Kaffeesack Onkel Otto 350g",
+    "roaster": "",
+    "url": "https://www.roastmarket.de/kaffeesack-onkel-otto-350g.html",
+    "price": 13.49
    },
    {
     "store": "Honest & Rare",
@@ -840,19 +840,19 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Speicherstadt Honduras 18 Conejo Bio Demeter Kaffee",
+    "title": "SUEDHANG Dark Muyu 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/speicherstadt-honduras-18-conejo-bio-demeter-kaffee.html",
-    "price": 11.99
+    "url": "https://www.roastmarket.de/suedhang-dark-muyu-250g.html",
+    "price": 13.5
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Speicherstadt Honduras 18 Conejo Bio Demeter Kaffee 250g",
+    "title": "SUEDHANG Dark Muyu",
     "roaster": "",
-    "url": "https://www.roastmarket.de/speicherstadt-honduras-18-conejo-bio-demeter-kaffee-250g.html",
-    "price": 11.99
+    "url": "https://www.roastmarket.de/suedhang-dark-muyu.html",
+    "price": 13.5
    }
   ],
   "italian-style-espresso-blend": [
@@ -932,19 +932,19 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Langen fairLANGEN Cafe Creme Bio 500g",
+    "title": "Hoppenworth & Ploch Bio Café Crème",
     "roaster": "",
-    "url": "https://www.roastmarket.de/langen-fairlangen-cafe-creme-bio-500g.html",
-    "price": 15.49
+    "url": "https://www.roastmarket.de/hoppenworth-ploch-bio-cafe-creme.html",
+    "price": 36.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Rösttrommel Bio Cafe Creme",
+    "title": "Teahouse Exclusives Organic Japan Ceremonial Matcha 80g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/roesttrommel-bio-cafe-creme.html",
-    "price": 35.9
+    "url": "https://www.roastmarket.de/teahouse-exclusives-organic-japan-ceremonial-matcha-80g.html",
+    "price": 34.99
    },
    {
     "store": "Honest & Rare",
