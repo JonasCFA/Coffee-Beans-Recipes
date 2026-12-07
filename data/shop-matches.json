@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-06T14:26:24.999Z",
+ "updated": "2026-12-07T17:01:35.611Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
-   "products": 31
+   "products": 30
   },
   "Nativo": {
    "ok": true,
@@ -59,19 +59,19 @@
   },
   "Elbgold": {
    "ok": true,
-   "products": 58
+   "products": 57
   },
   "Hoppenworth & Ploch": {
    "ok": true,
-   "products": 49
+   "products": 48
   },
   "Roast Market": {
    "ok": true,
-   "products": 3561
+   "products": 3549
   },
   "Honest & Rare": {
    "ok": true,
-   "products": 99
+   "products": 95
   }
  },
  "matches": {
@@ -506,7 +506,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.35
+    "price": 15.4
    },
    {
     "store": "Roast Market",
@@ -616,7 +616,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.35
+    "price": 15.4
    },
    {
     "store": "Roast Market",
