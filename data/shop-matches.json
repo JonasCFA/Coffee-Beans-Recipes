@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-07T17:01:35.611Z",
+ "updated": "2026-12-08T16:44:39.508Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
-   "products": 30
+   "products": 29
   },
   "Nativo": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "Bunca": {
    "ok": true,
-   "products": 34
+   "products": 36
   },
   "Bonanza Coffee": {
    "ok": true,
@@ -35,7 +35,7 @@
   },
   "The Barn": {
    "ok": true,
-   "products": 109
+   "products": 108
   },
   "Five Elephant": {
    "ok": true,
@@ -67,7 +67,7 @@
   },
   "Roast Market": {
    "ok": true,
-   "products": 3549
+   "products": 3572
   },
   "Honest & Rare": {
    "ok": true,
@@ -110,7 +110,7 @@
     "title": "Gatta Anaerobic Washed - Äthiopien Filter",
     "roaster": "",
     "url": "https://19grams.coffee/products/gatta-anaerobic-washed-athiopien-filter",
-    "price": 40
+    "price": 41
    },
    {
     "store": "The Barn",
@@ -148,7 +148,7 @@
     "title": "Peachy Daze",
     "roaster": "",
     "url": "https://www.dakcoffeeroasters.com/product/peachy-daze/",
-    "price": 24
+    "price": 19.9
    },
    {
     "store": "The Barn",
@@ -506,7 +506,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.4
+    "price": 15.42
    },
    {
     "store": "Roast Market",
@@ -616,7 +616,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.4
+    "price": 15.42
    },
    {
     "store": "Roast Market",
