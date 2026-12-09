@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:44:39.508Z",
+ "updated": "2026-12-09T18:58:39.112Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "Bunca": {
    "ok": true,
-   "products": 36
+   "products": 37
   },
   "Bonanza Coffee": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "19grams": {
    "ok": true,
-   "products": 157
+   "products": 156
   },
   "Higher Coffee Roastery": {
    "ok": true,
@@ -39,7 +39,7 @@
   },
   "Five Elephant": {
    "ok": true,
-   "products": 116
+   "products": 115
   },
   "Public Coffee Roasters": {
    "ok": true,
@@ -67,7 +67,7 @@
   },
   "Roast Market": {
    "ok": true,
-   "products": 3572
+   "products": 3578
   },
   "Honest & Rare": {
    "ok": true,
@@ -210,19 +210,19 @@
     "store": "Five Elephant",
     "city": "Berlin",
     "favorite": false,
-    "title": "KENYA Gondo AB – Espresso",
+    "title": "KENYA Gondo AA – Espresso",
     "roaster": "",
-    "url": "https://fiveelephant.com/products/kenya-gondo-ab-espresso",
-    "price": 15.89
+    "url": "https://fiveelephant.com/products/kenya-gondo-aa-espresso",
+    "price": 16.36
    },
    {
     "store": "Five Elephant",
     "city": "Berlin",
     "favorite": false,
-    "title": "KENYA Gondo AA – Espresso",
+    "title": "KENYA Karinga AA – Filter",
     "roaster": "",
-    "url": "https://fiveelephant.com/products/kenya-gondo-aa-espresso",
-    "price": 16.36
+    "url": "https://fiveelephant.com/products/kenya-karinga-aa-filter-1",
+    "price": 6.91
    },
    {
     "store": "Elbgold",
