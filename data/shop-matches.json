@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:58:39.112Z",
+ "updated": "2026-12-10T20:54:31.978Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "Bunca": {
    "ok": true,
-   "products": 37
+   "products": 36
   },
   "Bonanza Coffee": {
    "ok": true,
@@ -35,11 +35,11 @@
   },
   "The Barn": {
    "ok": true,
-   "products": 108
+   "products": 107
   },
   "Five Elephant": {
    "ok": true,
-   "products": 115
+   "products": 114
   },
   "Public Coffee Roasters": {
    "ok": true,
@@ -59,15 +59,15 @@
   },
   "Elbgold": {
    "ok": true,
-   "products": 57
+   "products": 58
   },
   "Hoppenworth & Ploch": {
    "ok": true,
-   "products": 48
+   "products": 47
   },
   "Roast Market": {
    "ok": true,
-   "products": 3578
+   "products": 3576
   },
   "Honest & Rare": {
    "ok": true,
@@ -110,7 +110,7 @@
     "title": "Gatta Anaerobic Washed - Äthiopien Filter",
     "roaster": "",
     "url": "https://19grams.coffee/products/gatta-anaerobic-washed-athiopien-filter",
-    "price": 41
+    "price": 40
    },
    {
     "store": "The Barn",
@@ -196,6 +196,15 @@
     "roaster": "",
     "url": "https://coffee-unlimited.com/produkt/kenia-baragwi/",
     "price": 9.45
+   },
+   {
+    "store": "The Barn",
+    "city": "Berlin",
+    "favorite": false,
+    "title": "KIUNYU PB",
+    "roaster": "",
+    "url": "https://www.thebarn.de/products/kiunyu-pb",
+    "price": 18.4
    },
    {
     "store": "The Barn",
@@ -305,7 +314,7 @@
     "title": "Hachi - Kolumbien Filter",
     "roaster": "",
     "url": "https://19grams.coffee/products/hachi-kolumbien-filter",
-    "price": 30
+    "price": 29
    },
    {
     "store": "19grams",
@@ -506,7 +515,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.42
+    "price": 15.26
    },
    {
     "store": "Roast Market",
@@ -616,7 +625,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.42
+    "price": 15.26
    },
    {
     "store": "Roast Market",
@@ -685,15 +694,6 @@
     "roaster": "",
     "url": "https://bonanzacoffee.de/products/velvet-dusk",
     "price": 42.6
-   },
-   {
-    "store": "Roast Market",
-    "city": "Germany",
-    "favorite": false,
-    "title": "Black Hat Coffee Prime Time Filter 250g",
-    "roaster": "",
-    "url": "https://www.roastmarket.de/black-hat-coffee-prime-time-filter-250g.html",
-    "price": 13.99
    }
   ],
   "sumatra-wet-hulled": [
@@ -798,7 +798,7 @@
     "title": "Finca Ecologica - Peru Rare Filter",
     "roaster": "",
     "url": "https://19grams.coffee/products/finca-ecologica-peru-rare-filter",
-    "price": 30
+    "price": 29
    },
    {
     "store": "Higher Coffee Roastery",
