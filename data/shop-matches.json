@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:54:31.978Z",
+ "updated": "2026-12-11T21:58:46.413Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "19grams": {
    "ok": true,
-   "products": 156
+   "products": 158
   },
   "Higher Coffee Roastery": {
    "ok": true,
@@ -31,15 +31,15 @@
   },
   "CULTD Coffee Unlimited": {
    "ok": true,
-   "products": 87
+   "products": 86
   },
   "The Barn": {
    "ok": true,
-   "products": 107
+   "products": 106
   },
   "Five Elephant": {
    "ok": true,
-   "products": 114
+   "products": 117
   },
   "Public Coffee Roasters": {
    "ok": true,
@@ -67,7 +67,7 @@
   },
   "Roast Market": {
    "ok": true,
-   "products": 3576
+   "products": 3579
   },
   "Honest & Rare": {
    "ok": true,
@@ -131,6 +131,15 @@
     "price": 17.9
    },
    {
+    "store": "Five Elephant",
+    "city": "Berlin",
+    "favorite": false,
+    "title": "ETHIOPIA Gatta Daye Bensa – Filter",
+    "roaster": "",
+    "url": "https://fiveelephant.com/products/ethiopia-gatta-daye-bensa-filter",
+    "price": 20.47
+   },
+   {
     "store": "Honest & Rare",
     "city": "Germany",
     "favorite": false,
@@ -180,6 +189,15 @@
     "price": 42.6
    },
    {
+    "store": "19grams",
+    "city": "Berlin",
+    "favorite": false,
+    "title": "Life After The Party - Neujahrs Kaffee",
+    "roaster": "",
+    "url": "https://19grams.coffee/products/life-after-the-party-neujahrs-kaffee",
+    "price": 18
+   },
+   {
     "store": "CULTD Coffee Unlimited",
     "city": "Hamburg",
     "favorite": false,
@@ -205,15 +223,6 @@
     "roaster": "",
     "url": "https://www.thebarn.de/products/kiunyu-pb",
     "price": 18.4
-   },
-   {
-    "store": "The Barn",
-    "city": "Berlin",
-    "favorite": false,
-    "title": "GATOMBOYA AA",
-    "roaster": "",
-    "url": "https://www.thebarn.de/products/gatomboya-aa",
-    "price": 15.4
    },
    {
     "store": "Five Elephant",
@@ -314,7 +323,7 @@
     "title": "Hachi - Kolumbien Filter",
     "roaster": "",
     "url": "https://19grams.coffee/products/hachi-kolumbien-filter",
-    "price": 29
+    "price": 30
    },
    {
     "store": "19grams",
@@ -329,19 +338,19 @@
     "store": "CULTD Coffee Unlimited",
     "city": "Hamburg",
     "favorite": false,
-    "title": "Colombia La Sirena Mandel Marzipan",
+    "title": "Colombia El Mirador Fruity Mousse",
     "roaster": "",
-    "url": "https://coffee-unlimited.com/produkt/colombia-la-sirena-mandel-marzipan/",
-    "price": 26.9
+    "url": "https://coffee-unlimited.com/produkt/colombia-el-mirador-fruity-mousse/",
+    "price": 24.9
    },
    {
     "store": "CULTD Coffee Unlimited",
     "city": "Hamburg",
     "favorite": false,
-    "title": "Colombia El Mirador Fruity Mousse",
+    "title": "Colombia La Mejorana",
     "roaster": "",
-    "url": "https://coffee-unlimited.com/produkt/colombia-el-mirador-fruity-mousse/",
-    "price": 24.9
+    "url": "https://coffee-unlimited.com/produkt/colombia-la-mejorana-2/",
+    "price": 8.25
    },
    {
     "store": "The Barn",
@@ -365,19 +374,19 @@
     "store": "Five Elephant",
     "city": "Berlin",
     "favorite": false,
-    "title": "COLOMBIA La Violeta Sidra – Filter",
+    "title": "COLOMBIA la Virginia – Espresso",
     "roaster": "",
-    "url": "https://fiveelephant.com/products/colombia-la-violeta-sidra-filter",
+    "url": "https://fiveelephant.com/products/colombia-la-virginia-espresso-2",
     "price": 21.03
    },
    {
     "store": "Five Elephant",
     "city": "Berlin",
     "favorite": false,
-    "title": "COLOMBIA Manos Juntas –  Holiday Espresso",
+    "title": "COLOMBIA Miraflores – Filter",
     "roaster": "",
-    "url": "https://fiveelephant.com/products/colombia-manos-juntas-holiday-espresso",
-    "price": 17.66
+    "url": "https://fiveelephant.com/products/colombia-miraflores-filter",
+    "price": 26.17
    },
    {
     "store": "Public Coffee Roasters",
@@ -515,7 +524,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.26
+    "price": 15.29
    },
    {
     "store": "Roast Market",
@@ -586,6 +595,15 @@
     "store": "The Barn",
     "city": "Berlin",
     "favorite": false,
+    "title": "WINTER COFFEE",
+    "roaster": "",
+    "url": "https://www.thebarn.de/products/la-colina",
+    "price": 15.4
+   },
+   {
+    "store": "The Barn",
+    "city": "Berlin",
+    "favorite": false,
     "title": "ANDRES RAMIREZ",
     "roaster": "",
     "url": "https://www.thebarn.de/products/andres-ramirez",
@@ -625,7 +643,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.26
+    "price": 15.29
    },
    {
     "store": "Roast Market",
@@ -795,10 +813,19 @@
     "store": "19grams",
     "city": "Berlin",
     "favorite": false,
+    "title": "Wilder Garcia - Peru Filter",
+    "roaster": "",
+    "url": "https://19grams.coffee/products/wilder-garcia-peru-filter",
+    "price": 40
+   },
+   {
+    "store": "19grams",
+    "city": "Berlin",
+    "favorite": false,
     "title": "Finca Ecologica - Peru Rare Filter",
     "roaster": "",
     "url": "https://19grams.coffee/products/finca-ecologica-peru-rare-filter",
-    "price": 29
+    "price": 30
    },
    {
     "store": "Higher Coffee Roastery",
