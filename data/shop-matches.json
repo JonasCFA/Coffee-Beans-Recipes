@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:58:46.413Z",
+ "updated": "2026-12-12T20:45:16.264Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
@@ -27,7 +27,7 @@
   },
   "Higher Coffee Roastery": {
    "ok": true,
-   "products": 36
+   "products": 37
   },
   "CULTD Coffee Unlimited": {
    "ok": true,
@@ -35,11 +35,11 @@
   },
   "The Barn": {
    "ok": true,
-   "products": 106
+   "products": 107
   },
   "Five Elephant": {
    "ok": true,
-   "products": 117
+   "products": 116
   },
   "Public Coffee Roasters": {
    "ok": true,
@@ -67,7 +67,7 @@
   },
   "Roast Market": {
    "ok": true,
-   "products": 3579
+   "products": 3572
   },
   "Honest & Rare": {
    "ok": true,
