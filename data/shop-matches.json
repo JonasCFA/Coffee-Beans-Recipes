@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:57:02.671Z",
+ "updated": "2026-12-14T22:42:28.933Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "Bunca": {
    "ok": true,
-   "products": 36
+   "products": 37
   },
   "Bonanza Coffee": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "19grams": {
    "ok": true,
-   "products": 158
+   "products": 157
   },
   "Higher Coffee Roastery": {
    "ok": true,
@@ -31,11 +31,11 @@
   },
   "CULTD Coffee Unlimited": {
    "ok": true,
-   "products": 86
+   "products": 87
   },
   "The Barn": {
    "ok": true,
-   "products": 107
+   "products": 105
   },
   "Five Elephant": {
    "ok": true,
@@ -59,7 +59,7 @@
   },
   "Elbgold": {
    "ok": true,
-   "products": 58
+   "products": 57
   },
   "Hoppenworth & Ploch": {
    "ok": true,
@@ -67,7 +67,7 @@
   },
   "Roast Market": {
    "ok": true,
-   "products": 3572
+   "products": 3587
   },
   "Honest & Rare": {
    "ok": true,
@@ -323,7 +323,7 @@
     "title": "Hachi - Kolumbien Filter",
     "roaster": "",
     "url": "https://19grams.coffee/products/hachi-kolumbien-filter",
-    "price": 30
+    "price": 29
    },
    {
     "store": "19grams",
@@ -338,19 +338,28 @@
     "store": "CULTD Coffee Unlimited",
     "city": "Hamburg",
     "favorite": false,
+    "title": "Colombia Finca Capillo del Rosario Irish Cream",
+    "roaster": "",
+    "url": "https://coffee-unlimited.com/produkt/colombia-finca-capillo-del-rosario-irish-cream/",
+    "price": 26.9
+   },
+   {
+    "store": "CULTD Coffee Unlimited",
+    "city": "Hamburg",
+    "favorite": false,
     "title": "Colombia El Mirador Fruity Mousse",
     "roaster": "",
     "url": "https://coffee-unlimited.com/produkt/colombia-el-mirador-fruity-mousse/",
     "price": 24.9
    },
    {
-    "store": "CULTD Coffee Unlimited",
-    "city": "Hamburg",
+    "store": "The Barn",
+    "city": "Berlin",
     "favorite": false,
-    "title": "Colombia La Mejorana",
+    "title": "JAIRO ARCILA",
     "roaster": "",
-    "url": "https://coffee-unlimited.com/produkt/colombia-la-mejorana-2/",
-    "price": 8.25
+    "url": "https://www.thebarn.de/products/jairo-arcila",
+    "price": 25
    },
    {
     "store": "The Barn",
@@ -360,15 +369,6 @@
     "roaster": "",
     "url": "https://www.thebarn.de/products/winter-lollipop",
     "price": 25.4
-   },
-   {
-    "store": "The Barn",
-    "city": "Berlin",
-    "favorite": false,
-    "title": "GUAVA BANANA",
-    "roaster": "",
-    "url": "https://www.thebarn.de/products/guava-banana",
-    "price": 21.9
    },
    {
     "store": "Five Elephant",
@@ -524,7 +524,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.29
+    "price": 15.23
    },
    {
     "store": "Roast Market",
@@ -643,7 +643,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.29
+    "price": 15.23
    },
    {
     "store": "Roast Market",
@@ -825,7 +825,7 @@
     "title": "Finca Ecologica - Peru Rare Filter",
     "roaster": "",
     "url": "https://19grams.coffee/products/finca-ecologica-peru-rare-filter",
-    "price": 30
+    "price": 29
    },
    {
     "store": "Higher Coffee Roastery",
@@ -899,7 +899,7 @@
     "title": "SHADOW BLEND",
     "roaster": "",
     "url": "https://bunca.coffee/products/shadow-blend",
-    "price": 11.9
+    "price": 20.9
    },
    {
     "store": "CULTD Coffee Unlimited",
