@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-16T15:59:09.772Z",
+ "updated": "2026-12-17T11:41:41.348Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
-   "products": 28
+   "products": 29
   },
   "Nativo": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "19grams": {
    "ok": true,
-   "products": 155
+   "products": 156
   },
   "Higher Coffee Roastery": {
    "ok": true,
@@ -59,7 +59,7 @@
   },
   "Elbgold": {
    "ok": true,
-   "products": 57
+   "products": 58
   },
   "Hoppenworth & Ploch": {
    "ok": true,
@@ -67,7 +67,7 @@
   },
   "Roast Market": {
    "ok": true,
-   "products": 3544
+   "products": 3518
   },
   "Honest & Rare": {
    "ok": true,
@@ -512,15 +512,6 @@
     "store": "The Barn",
     "city": "Berlin",
     "favorite": false,
-    "title": "SUNDROP",
-    "roaster": "",
-    "url": "https://www.thebarn.de/products/sundrop",
-    "price": 16.4
-   },
-   {
-    "store": "The Barn",
-    "city": "Berlin",
-    "favorite": false,
     "title": "SUNDROP PEABERRY",
     "roaster": "",
     "url": "https://www.thebarn.de/products/sundrop-peaberry",
@@ -861,7 +852,7 @@
     "title": "LOS CASERIOS",
     "roaster": "",
     "url": "https://www.thebarn.de/products/los-pirineos-bourbon-copy",
-    "price": 65.9
+    "price": 16.4
    },
    {
     "store": "Roast Market",
