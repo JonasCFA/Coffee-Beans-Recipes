@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:41:41.348Z",
+ "updated": "2026-12-18T11:20:38.791Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "Bunca": {
    "ok": true,
-   "products": 37
+   "products": 36
   },
   "Bonanza Coffee": {
    "ok": true,
@@ -27,7 +27,7 @@
   },
   "Higher Coffee Roastery": {
    "ok": true,
-   "products": 36
+   "products": 35
   },
   "CULTD Coffee Unlimited": {
    "ok": true,
@@ -35,7 +35,7 @@
   },
   "The Barn": {
    "ok": true,
-   "products": 105
+   "products": 104
   },
   "Five Elephant": {
    "ok": true,
@@ -67,7 +67,7 @@
   },
   "Roast Market": {
    "ok": true,
-   "products": 3518
+   "products": 3515
   },
   "Honest & Rare": {
    "ok": true,
@@ -222,7 +222,7 @@
     "title": "KIUNYU PB",
     "roaster": "",
     "url": "https://www.thebarn.de/products/kiunyu-pb",
-    "price": 18.4
+    "price": 15.4
    },
    {
     "store": "Five Elephant",
@@ -255,19 +255,19 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Caffè Corsini Kenya \"AA\" Washed 250g",
+    "title": "Coffee Annan Uganda Filter 350g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/corsini-caffe-kenya-aa-washed-bohnen-250g.html",
-    "price": 8.49
+    "url": "https://www.roastmarket.de/coffee-annan-uganda-filter-350g.html",
+    "price": 15.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Coffee Annan Kenya Filter 350g",
+    "title": "Caffè Corsini Kenya \"AA\" Washed 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/coffee-annan-kenya-filter-350g.html",
-    "price": 15.99
+    "url": "https://www.roastmarket.de/corsini-caffe-kenya-aa-washed-bohnen-250g.html",
+    "price": 8.49
    },
    {
     "store": "Honest & Rare",
@@ -401,19 +401,19 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Vee’s Organic Kolumbien 250g",
+    "title": "Alrighty Kolumbien Espresso 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/vee-s-organic-kolumbien-250g.html",
-    "price": 9.99
+    "url": "https://www.roastmarket.de/alrighty-kolumbien-espresso-250g.html",
+    "price": 11.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Vee’s Organic Kolumbien",
+    "title": "Julius Meinl Limited Edition Colombia Monteblanco 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/vee-s-organic-kolumbien.html",
-    "price": 9.99
+    "url": "https://www.roastmarket.de/julius-meinl-limited-edition-colombia-monteblanco-250g.html",
+    "price": 16.99
    },
    {
     "store": "Honest & Rare",
@@ -435,15 +435,6 @@
     "roaster": "",
     "url": "https://www.dakcoffeeroasters.com/product/biscotti/",
     "price": 13.95
-   },
-   {
-    "store": "Bunca",
-    "city": "",
-    "favorite": true,
-    "title": "BREAKFAST CLUB",
-    "roaster": "",
-    "url": "https://bunca.coffee/products/breakfast-club",
-    "price": 12.9
    },
    {
     "store": "Bunca",
@@ -524,25 +515,16 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.18
+    "price": 15.19
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Drago Mocambo Brasilia 250g",
+    "title": "Stockholm Coffee Roasters Silver Bullet 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/mocambo-brasilia-bohnen-250g.html",
-    "price": 6.9
-   },
-   {
-    "store": "Roast Market",
-    "city": "Germany",
-    "favorite": false,
-    "title": "Caffè Corsini Brasil Santos 250g",
-    "roaster": "",
-    "url": "https://www.roastmarket.de/corsini-caffe-brasil-santos-bohnen-250g.html",
-    "price": 7.49
+    "url": "https://www.roastmarket.de/stockholm-coffee-roasters-silver-bullet-250g.html",
+    "price": 12.89
    },
    {
     "store": "Honest & Rare",
@@ -643,25 +625,25 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.18
+    "price": 15.19
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Caffè Corsini Guatemala Huehuetenango Highland Coffee 250g",
+    "title": "Black Hat Coffee Fortuna Espresso 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/caffe-corsini-guatemala-huehuetenango-highland-coffee-bohnen-250g.html",
-    "price": 8.49
+    "url": "https://www.roastmarket.de/black-hat-coffee-fortuna-espresso-250g.html",
+    "price": 14.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Dinzler Kaffee Guatemala 250g",
+    "title": "Wildkaffee Guatemala San Lorenzo 350g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/dinzler-kaffee-guatemala-250g.html",
-    "price": 8.99
+    "url": "https://www.roastmarket.de/wildkaffee-guatemala-san-lorenzo-350g.html",
+    "price": 15.49
    },
    {
     "store": "Honest & Rare",
@@ -858,19 +840,19 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Dinzler Espresso Peru Organico 250g",
+    "title": "Mount Hagen Peru Kaffee Bio",
     "roaster": "",
-    "url": "https://www.roastmarket.de/dinzler-espresso-peru-organico-250g.html",
-    "price": 9.99
+    "url": "https://www.roastmarket.de/mount-hagen-peru-kaffee-bio.html",
+    "price": 7.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Dinzler Espresso Peru Organico",
+    "title": "Alrighty Honduras Espresso 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/dinzler-espresso-peru-organico.html",
-    "price": 9.99
+    "url": "https://www.roastmarket.de/alrighty-honduras-crema-250g.html",
+    "price": 10.49
    }
   ],
   "italian-style-espresso-blend": [
@@ -950,19 +932,19 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Speicherstadt Schümli Café Crème 250g",
+    "title": "Hoppenworth & Ploch Bio Café Crème",
     "roaster": "",
-    "url": "https://www.roastmarket.de/speicherstadt-schuemli-cafe-creme-bohnen-250g.html",
-    "price": 9.99
+    "url": "https://www.roastmarket.de/hoppenworth-ploch-bio-cafe-creme.html",
+    "price": 36.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Speicherstadt Schümli Café Crème 500g",
+    "title": "Coffee Annan House Blend 350g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/speicherstadt-schuemli-cafe-creme-bohnen-500g.html",
-    "price": 19.99
+    "url": "https://www.roastmarket.de/coffee-annan-house-blend-350g.html",
+    "price": 12.99
    },
    {
     "store": "Honest & Rare",
