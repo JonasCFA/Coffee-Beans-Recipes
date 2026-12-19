@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T11:20:38.791Z",
+ "updated": "2026-12-19T10:47:23.948Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
-   "products": 29
+   "products": 28
   },
   "Nativo": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "19grams": {
    "ok": true,
-   "products": 156
+   "products": 158
   },
   "Higher Coffee Roastery": {
    "ok": true,
@@ -39,7 +39,7 @@
   },
   "Five Elephant": {
    "ok": true,
-   "products": 119
+   "products": 117
   },
   "Public Coffee Roasters": {
    "ok": true,
@@ -63,7 +63,7 @@
   },
   "Hoppenworth & Ploch": {
    "ok": true,
-   "products": 46
+   "products": 47
   },
   "Roast Market": {
    "ok": true,
@@ -150,15 +150,6 @@
    }
   ],
   "ethiopia-washed-yirgacheffe-gedeb": [
-   {
-    "store": "DAK Coffee Roasters",
-    "city": "Amsterdam",
-    "favorite": true,
-    "title": "Peachy Daze",
-    "roaster": "",
-    "url": "https://www.dakcoffeeroasters.com/product/peachy-daze/",
-    "price": 19.9
-   },
    {
     "store": "The Barn",
     "city": "Berlin",
@@ -515,7 +506,16 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.19
+    "price": 15.12
+   },
+   {
+    "store": "Roast Market",
+    "city": "Germany",
+    "favorite": false,
+    "title": "Supremo Tesouro Brazil",
+    "roaster": "",
+    "url": "https://www.roastmarket.de/supremo-tesouro-brazil.html",
+    "price": 9.49
    },
    {
     "store": "Roast Market",
@@ -625,7 +625,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.19
+    "price": 15.12
    },
    {
     "store": "Roast Market",
@@ -959,10 +959,10 @@
     "store": "Honest & Rare",
     "city": "Germany",
     "favorite": false,
-    "title": "Ettli Espresso Special Blend",
+    "title": "Café Crema Special Blend",
     "roaster": "",
-    "url": "https://www.honest-rare.de/ettli-espresso-special-blend/",
-    "price": 16.2
+    "url": "https://www.honest-rare.de/ettli-cafe-crema-special-blend/",
+    "price": 15.45
    }
   ],
   "tanzania-peaberry": []
