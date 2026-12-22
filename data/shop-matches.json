@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:59:53.078Z",
+ "updated": "2026-12-22T12:43:24.917Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
@@ -35,11 +35,11 @@
   },
   "The Barn": {
    "ok": true,
-   "products": 104
+   "products": 105
   },
   "Five Elephant": {
    "ok": true,
-   "products": 117
+   "products": 119
   },
   "Public Coffee Roasters": {
    "ok": true,
@@ -63,15 +63,15 @@
   },
   "Hoppenworth & Ploch": {
    "ok": true,
-   "products": 45
+   "products": 46
   },
   "Roast Market": {
    "ok": true,
-   "products": 3532
+   "products": 3529
   },
   "Honest & Rare": {
    "ok": true,
-   "products": 95
+   "products": 90
   }
  },
  "matches": {
@@ -219,19 +219,19 @@
     "store": "Five Elephant",
     "city": "Berlin",
     "favorite": false,
-    "title": "KENYA Gondo AA – Espresso",
+    "title": "KENYA Karatu AB – Espresso",
     "roaster": "",
-    "url": "https://fiveelephant.com/products/kenya-gondo-aa-espresso",
-    "price": 16.36
+    "url": "https://fiveelephant.com/products/kenya-karatu-ab-espresso",
+    "price": 15.89
    },
    {
     "store": "Five Elephant",
     "city": "Berlin",
     "favorite": false,
-    "title": "KENYA Karinga AA – Filter",
+    "title": "KENYA Nginda Estate – Filter",
     "roaster": "",
-    "url": "https://fiveelephant.com/products/kenya-karinga-aa-filter-1",
-    "price": 6.91
+    "url": "https://fiveelephant.com/products/ethiopia-gatta-daye-bensa-filter-copy",
+    "price": 20.47
    },
    {
     "store": "Elbgold",
@@ -246,10 +246,10 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "roastmarket ORIGINS KENYA",
+    "title": "Caffè Corsini Kenya \"AA\" Washed 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/roastmarket-origins-kenya.html",
-    "price": 9.99
+    "url": "https://www.roastmarket.de/corsini-caffe-kenya-aa-washed-bohnen-250g.html",
+    "price": 8.49
    },
    {
     "store": "Roast Market",
@@ -392,19 +392,19 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Alrighty Kolumbien Espresso 250g",
+    "title": "Murnauer Cauca Kolumbien Bio 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/alrighty-kolumbien-espresso-250g.html",
-    "price": 11.99
+    "url": "https://www.roastmarket.de/murnauer-cauca-kolumbien-bio-250g.html",
+    "price": 9.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Julius Meinl Limited Edition Colombia Monteblanco 250g",
+    "title": "Public Coffee Roasters Huila",
     "roaster": "",
-    "url": "https://www.roastmarket.de/julius-meinl-limited-edition-colombia-monteblanco-250g.html",
-    "price": 16.99
+    "url": "https://www.roastmarket.de/public-coffee-roasters-huila.html",
+    "price": 9.99
    },
    {
     "store": "Honest & Rare",
@@ -506,25 +506,25 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.18
+    "price": 15.17
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Supremo Tesouro Brazil",
+    "title": "Hanseatic Coffee Roasters Brasil Fine Cup",
     "roaster": "",
-    "url": "https://www.roastmarket.de/supremo-tesouro-brazil.html",
-    "price": 9.49
+    "url": "https://www.roastmarket.de/hanseatic-brasil-fine-cup.html",
+    "price": 29.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "roastmarket ORIGINS BRAZIL",
+    "title": "Lykke Brazil Oj! 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/roastmarket-origins-brazil.html",
-    "price": 9.99
+    "url": "https://www.roastmarket.de/lykke-brazil-oj-250g.html",
+    "price": 13.99
    },
    {
     "store": "Honest & Rare",
@@ -625,25 +625,25 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.18
+    "price": 15.17
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Black Hat Coffee Fortuna Espresso 250g",
+    "title": "Dinzler Kaffee Guatemala 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/black-hat-coffee-fortuna-espresso-250g.html",
-    "price": 14.99
+    "url": "https://www.roastmarket.de/dinzler-kaffee-guatemala-250g.html",
+    "price": 8.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Wildkaffee Guatemala San Lorenzo 350g",
+    "title": "Dinzler Kaffee Guatemala",
     "roaster": "",
-    "url": "https://www.roastmarket.de/wildkaffee-guatemala-san-lorenzo-350g.html",
-    "price": 15.49
+    "url": "https://www.roastmarket.de/dinzler-kaffee-guatemala.html",
+    "price": 8.99
    },
    {
     "store": "Honest & Rare",
@@ -840,19 +840,19 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Alrighty Honduras Espresso 250g",
+    "title": "Erste Tegernseer Kaffeerösterei Peru Finca Negrisa Bio 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/alrighty-honduras-crema-250g.html",
-    "price": 10.49
+    "url": "https://www.roastmarket.de/erste-tegernseer-kaffeeroesterei-peru-finca-negrisa-bio-250g.html",
+    "price": 13.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Heidelberg Kaffee Philosophenweg 250g",
+    "title": "Wittmann Kaffee Honduras Bio 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/heidelberg-kaffee-philosophenweg-250g.html",
-    "price": 10.79
+    "url": "https://www.roastmarket.de/wittmann-kaffee-honduras-bio-250g.html",
+    "price": 10.49
    }
   ],
   "italian-style-espresso-blend": [
@@ -932,19 +932,19 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Hoppenworth & Ploch Bio Café Crème",
+    "title": "roastmarket Bio Blend",
     "roaster": "",
-    "url": "https://www.roastmarket.de/hoppenworth-ploch-bio-cafe-creme.html",
-    "price": 36.99
+    "url": "https://www.roastmarket.de/roastmarket-bio-blend.html",
+    "price": 21.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Coffee Annan House Blend 350g",
+    "title": "roastmarket Espresso Blend",
     "roaster": "",
-    "url": "https://www.roastmarket.de/coffee-annan-house-blend-350g.html",
-    "price": 12.99
+    "url": "https://www.roastmarket.de/roastmarket-espresso-blend.html",
+    "price": 19.99
    },
    {
     "store": "Honest & Rare",
