@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:43:24.917Z",
+ "updated": "2026-12-23T12:20:13.780Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
@@ -39,7 +39,7 @@
   },
   "Five Elephant": {
    "ok": true,
-   "products": 119
+   "products": 118
   },
   "Public Coffee Roasters": {
    "ok": true,
@@ -67,7 +67,7 @@
   },
   "Roast Market": {
    "ok": true,
-   "products": 3529
+   "products": 3570
   },
   "Honest & Rare": {
    "ok": true,
@@ -506,7 +506,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.17
+    "price": 15.14
    },
    {
     "store": "Roast Market",
@@ -625,7 +625,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.17
+    "price": 15.14
    },
    {
     "store": "Roast Market",
@@ -840,18 +840,18 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Erste Tegernseer Kaffeerösterei Peru Finca Negrisa Bio 250g",
+    "title": "Wittmann Kaffee Honduras Bio 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/erste-tegernseer-kaffeeroesterei-peru-finca-negrisa-bio-250g.html",
-    "price": 13.99
+    "url": "https://www.roastmarket.de/wittmann-kaffee-honduras-bio-250g.html",
+    "price": 10.49
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Wittmann Kaffee Honduras Bio 250g",
+    "title": "Wittmann Kaffee Honduras Bio",
     "roaster": "",
-    "url": "https://www.roastmarket.de/wittmann-kaffee-honduras-bio-250g.html",
+    "url": "https://www.roastmarket.de/wittmann-kaffee-honduras-bio.html",
     "price": 10.49
    }
   ],
@@ -932,19 +932,19 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "roastmarket Bio Blend",
+    "title": "Hanseatic Coffee Roasters Coffee House Crema",
     "roaster": "",
-    "url": "https://www.roastmarket.de/roastmarket-bio-blend.html",
-    "price": 21.99
+    "url": "https://www.roastmarket.de/hanseatic-coffee-house-crema.html",
+    "price": 29.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "roastmarket Espresso Blend",
+    "title": "O'ccaffè Café Crème LEH",
     "roaster": "",
-    "url": "https://www.roastmarket.de/roastmarket-espresso-blend.html",
-    "price": 19.99
+    "url": "https://www.roastmarket.de/o-ccaffe-cafe-creme-leh.html",
+    "price": 21.99
    },
    {
     "store": "Honest & Rare",
