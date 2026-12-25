@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:29:21.092Z",
+ "updated": "2026-12-25T12:15:21.444Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
@@ -67,7 +67,7 @@
   },
   "Roast Market": {
    "ok": true,
-   "products": 3485
+   "products": 3579
   },
   "Honest & Rare": {
    "ok": true,
@@ -255,10 +255,10 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "roastmarket ORIGINS KENYA 250g",
+    "title": "Coffee Annan Kenya Filter 350g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/caffe-corsini-ethiopia-harenna-250g.html",
-    "price": 9.99
+    "url": "https://www.roastmarket.de/coffee-annan-kenya-filter-350g.html",
+    "price": 15.99
    },
    {
     "store": "Honest & Rare",
@@ -392,18 +392,18 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Caffè Corsini Colombia Medellin Supremo 250g",
+    "title": "Murnauer Cauca Kolumbien Bio 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/corsini-caffe-colombia-medellin-supremo-bohnen-250g.html",
-    "price": 8.99
+    "url": "https://www.roastmarket.de/murnauer-cauca-kolumbien-bio-250g.html",
+    "price": 9.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Public Coffee Roasters Huila 250g",
+    "title": "Public Coffee Roasters Huila",
     "roaster": "",
-    "url": "https://www.roastmarket.de/public-coffee-roasters-huila-250g-2660.html",
+    "url": "https://www.roastmarket.de/public-coffee-roasters-huila.html",
     "price": 9.99
    },
    {
@@ -506,25 +506,25 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.16
+    "price": 15.14
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Hoppenworth & Ploch Sertão Brasil Hell",
+    "title": "Hanseatic Coffee Roasters Brasil Fine Cup",
     "roaster": "",
-    "url": "https://www.roastmarket.de/hoppenworth-ploch-sert-o-brasil-hell.html",
-    "price": 36.99
+    "url": "https://www.roastmarket.de/hanseatic-brasil-fine-cup.html",
+    "price": 29.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Murnauer Fazenda Rainha Brasilien 250g",
+    "title": "Lykke Brazil Oj! 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/murnauer-fazenda-rainha-brasilien-250g.html",
-    "price": 8.49
+    "url": "https://www.roastmarket.de/lykke-brazil-oj-250g.html",
+    "price": 13.99
    },
    {
     "store": "Honest & Rare",
@@ -625,24 +625,24 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.16
+    "price": 15.14
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Berliner Kaffeerösterei Guatemala Finca Ceylan Bio",
+    "title": "Dinzler Kaffee Guatemala 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/berliner-kaffeeroesterei-guatemala-finca-ceylan.html",
-    "price": 9.99
+    "url": "https://www.roastmarket.de/dinzler-kaffee-guatemala-250g.html",
+    "price": 8.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Murnauer San Miguel Guatemala 250g",
+    "title": "Dinzler Kaffee Guatemala",
     "roaster": "",
-    "url": "https://www.roastmarket.de/murnauer-san-miguel-guatemala-250g.html",
+    "url": "https://www.roastmarket.de/dinzler-kaffee-guatemala.html",
     "price": 8.99
    },
    {
@@ -840,19 +840,19 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Murnauer San Pedro Honduras Bio 250g",
+    "title": "Wittmann Kaffee Honduras Bio 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/murnauer-san-pedro-bio-honduras-250g.html",
-    "price": 9.99
+    "url": "https://www.roastmarket.de/wittmann-kaffee-honduras-bio-250g.html",
+    "price": 10.49
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Murnauer San Pedro Honduras Bio",
+    "title": "Wittmann Kaffee Honduras Bio",
     "roaster": "",
-    "url": "https://www.roastmarket.de/murnauer-san-pedro-bio-honduras.html",
-    "price": 9.99
+    "url": "https://www.roastmarket.de/wittmann-kaffee-honduras-bio.html",
+    "price": 10.49
    }
   ],
   "italian-style-espresso-blend": [
@@ -932,19 +932,19 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Andraschko Rendez Vous Crema Blend 500g",
+    "title": "Hanseatic Coffee Roasters Coffee House Crema",
     "roaster": "",
-    "url": "https://www.roastmarket.de/andraschko-rendez-vous-crema-blend-500g.html",
-    "price": 18.49
+    "url": "https://www.roastmarket.de/hanseatic-coffee-house-crema.html",
+    "price": 29.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Hoppenworth & Ploch Espresso Blend 250g",
+    "title": "Vee's Peru Organic Geisha Blend 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/hoppenworth-ploch-espresso-blend-250g.html",
-    "price": 10.99
+    "url": "https://www.roastmarket.de/vee-s-peru-organic-geisha-blend-250g.html",
+    "price": 14.99
    },
    {
     "store": "Honest & Rare",
