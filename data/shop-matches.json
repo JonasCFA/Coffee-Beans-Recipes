@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:15:21.444Z",
+ "updated": "2026-12-26T11:41:57.400Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "Bonanza Coffee": {
    "ok": true,
-   "products": 15
+   "products": 13
   },
   "19grams": {
    "ok": true,
@@ -170,15 +170,6 @@
    }
   ],
   "kenya-aa-washed": [
-   {
-    "store": "Bonanza Coffee",
-    "city": "Berlin",
-    "favorite": false,
-    "title": "Velvet Dusk",
-    "roaster": "",
-    "url": "https://bonanzacoffee.de/products/velvet-dusk",
-    "price": 42.6
-   },
    {
     "store": "19grams",
     "city": "Berlin",
@@ -506,7 +497,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.14
+    "price": 15.17
    },
    {
     "store": "Roast Market",
@@ -625,7 +616,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.14
+    "price": 15.17
    },
    {
     "store": "Roast Market",
@@ -677,15 +668,6 @@
   ],
   "panama-geisha": [],
   "rwanda-burundi-washed": [
-   {
-    "store": "Bonanza Coffee",
-    "city": "Berlin",
-    "favorite": false,
-    "title": "Velvet Dusk",
-    "roaster": "",
-    "url": "https://bonanzacoffee.de/products/velvet-dusk",
-    "price": 42.6
-   },
    {
     "store": "Roast Market",
     "city": "Germany",
