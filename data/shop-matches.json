@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T11:49:11.723Z",
+ "updated": "2026-12-28T14:19:56.161Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
-   "products": 26
+   "products": 31
   },
   "Nativo": {
    "ok": true,
@@ -35,11 +35,11 @@
   },
   "The Barn": {
    "ok": true,
-   "products": 105
+   "products": 104
   },
   "Five Elephant": {
    "ok": true,
-   "products": 118
+   "products": 117
   },
   "Public Coffee Roasters": {
    "ok": true,
@@ -63,15 +63,15 @@
   },
   "Hoppenworth & Ploch": {
    "ok": true,
-   "products": 46
+   "products": 45
   },
   "Roast Market": {
    "ok": true,
-   "products": 3579
+   "products": 3555
   },
   "Honest & Rare": {
    "ok": true,
-   "products": 90
+   "products": 95
   }
  },
  "matches": {
@@ -383,18 +383,18 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Murnauer Cauca Kolumbien Bio 250g",
+    "title": "Public Coffee Roasters Huila",
     "roaster": "",
-    "url": "https://www.roastmarket.de/murnauer-cauca-kolumbien-bio-250g.html",
+    "url": "https://www.roastmarket.de/public-coffee-roasters-huila.html",
     "price": 9.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Public Coffee Roasters Huila",
+    "title": "Public Coffee Roasters Huila 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/public-coffee-roasters-huila.html",
+    "url": "https://www.roastmarket.de/public-coffee-roasters-huila-250g-2660.html",
     "price": 9.99
    },
    {
@@ -497,7 +497,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.17
+    "price": 15.13
    },
    {
     "store": "Roast Market",
@@ -512,10 +512,10 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Lykke Brazil Oj! 250g",
+    "title": "Berliner Kaffeerösterei Brasilien Fazenda da Lagoa 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/lykke-brazil-oj-250g.html",
-    "price": 13.99
+    "url": "https://www.roastmarket.de/berliner-kaffeeroesterei-brasilien-fazenda-da-lagoa-250g.html",
+    "price": 6.99
    },
    {
     "store": "Honest & Rare",
@@ -616,25 +616,25 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.17
+    "price": 15.13
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Dinzler Kaffee Guatemala 250g",
+    "title": "Nord Coast Coffee Guatemala Las Capuchinas 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/dinzler-kaffee-guatemala-250g.html",
-    "price": 8.99
+    "url": "https://www.roastmarket.de/nord-coast-coffee-guatemala-las-capuchinas-250g-8242.html",
+    "price": 11.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Dinzler Kaffee Guatemala",
+    "title": "Berliner Kaffeerösterei Guatemala Finca Ceylan Bio",
     "roaster": "",
-    "url": "https://www.roastmarket.de/dinzler-kaffee-guatemala.html",
-    "price": 8.99
+    "url": "https://www.roastmarket.de/berliner-kaffeeroesterei-guatemala-finca-ceylan.html",
+    "price": 9.99
    },
    {
     "store": "Honest & Rare",
@@ -666,7 +666,17 @@
     "price": 16
    }
   ],
-  "panama-geisha": [],
+  "panama-geisha": [
+   {
+    "store": "The Barn",
+    "city": "Berlin",
+    "favorite": false,
+    "title": "ELIDA GESHA NATURAL",
+    "roaster": "",
+    "url": "https://www.thebarn.de/products/elida-gesha-natural",
+    "price": 48
+   }
+  ],
   "rwanda-burundi-washed": [
    {
     "store": "Roast Market",
@@ -679,6 +689,15 @@
    }
   ],
   "sumatra-wet-hulled": [
+   {
+    "store": "DAK Coffee Roasters",
+    "city": "Amsterdam",
+    "favorite": true,
+    "title": "Cherry Drops",
+    "roaster": "",
+    "url": "https://www.dakcoffeeroasters.com/product/cherry-drops/",
+    "price": 21
+   },
    {
     "store": "CULTD Coffee Unlimited",
     "city": "Hamburg",
@@ -755,6 +774,15 @@
    }
   ],
   "peru-or-honduras-washed": [
+   {
+    "store": "DAK Coffee Roasters",
+    "city": "Amsterdam",
+    "favorite": true,
+    "title": "Pom Pom",
+    "roaster": "",
+    "url": "https://www.dakcoffeeroasters.com/product/pom-pom/",
+    "price": 18.9
+   },
    {
     "store": "Nativo",
     "city": "Frankfurt",
@@ -914,18 +942,18 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Hanseatic Coffee Roasters Coffee House Crema",
+    "title": "Vee's Peru Organic Geisha Blend 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/hanseatic-coffee-house-crema.html",
-    "price": 29.99
+    "url": "https://www.roastmarket.de/vee-s-peru-organic-geisha-blend-250g.html",
+    "price": 14.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Vee's Peru Organic Geisha Blend 250g",
+    "title": "Vee's Peru Organic Geisha Blend",
     "roaster": "",
-    "url": "https://www.roastmarket.de/vee-s-peru-organic-geisha-blend-250g.html",
+    "url": "https://www.roastmarket.de/vee-s-peru-organic-geisha-blend.html",
     "price": 14.99
    },
    {
