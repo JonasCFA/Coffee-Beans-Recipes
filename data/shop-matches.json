@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:19:56.161Z",
+ "updated": "2026-12-29T13:33:07.247Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "19grams": {
    "ok": true,
-   "products": 157
+   "products": 156
   },
   "Higher Coffee Roastery": {
    "ok": true,
@@ -35,11 +35,11 @@
   },
   "The Barn": {
    "ok": true,
-   "products": 104
+   "products": 101
   },
   "Five Elephant": {
    "ok": true,
-   "products": 117
+   "products": 118
   },
   "Public Coffee Roasters": {
    "ok": true,
@@ -67,7 +67,7 @@
   },
   "Roast Market": {
    "ok": true,
-   "products": 3555
+   "products": 3548
   },
   "Honest & Rare": {
    "ok": true,
@@ -383,18 +383,18 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Public Coffee Roasters Huila",
+    "title": "Murnauer Cauca Kolumbien Bio 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/public-coffee-roasters-huila.html",
+    "url": "https://www.roastmarket.de/murnauer-cauca-kolumbien-bio-250g.html",
     "price": 9.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Public Coffee Roasters Huila 250g",
+    "title": "Public Coffee Roasters Huila",
     "roaster": "",
-    "url": "https://www.roastmarket.de/public-coffee-roasters-huila-250g-2660.html",
+    "url": "https://www.roastmarket.de/public-coffee-roasters-huila.html",
     "price": 9.99
    },
    {
@@ -497,7 +497,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.13
+    "price": 15.12
    },
    {
     "store": "Roast Market",
@@ -512,10 +512,10 @@
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Berliner Kaffeerösterei Brasilien Fazenda da Lagoa 250g",
+    "title": "Lykke Brazil Oj! 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/berliner-kaffeeroesterei-brasilien-fazenda-da-lagoa-250g.html",
-    "price": 6.99
+    "url": "https://www.roastmarket.de/lykke-brazil-oj-250g.html",
+    "price": 13.99
    },
    {
     "store": "Honest & Rare",
@@ -616,25 +616,25 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.13
+    "price": 15.12
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Nord Coast Coffee Guatemala Las Capuchinas 250g",
+    "title": "Dinzler Kaffee Guatemala 250g",
     "roaster": "",
-    "url": "https://www.roastmarket.de/nord-coast-coffee-guatemala-las-capuchinas-250g-8242.html",
-    "price": 11.99
+    "url": "https://www.roastmarket.de/dinzler-kaffee-guatemala-250g.html",
+    "price": 8.99
    },
    {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
-    "title": "Berliner Kaffeerösterei Guatemala Finca Ceylan Bio",
+    "title": "Dinzler Kaffee Guatemala",
     "roaster": "",
-    "url": "https://www.roastmarket.de/berliner-kaffeeroesterei-guatemala-finca-ceylan.html",
-    "price": 9.99
+    "url": "https://www.roastmarket.de/dinzler-kaffee-guatemala.html",
+    "price": 8.99
    },
    {
     "store": "Honest & Rare",
@@ -845,6 +845,15 @@
     "roaster": "",
     "url": "https://www.thebarn.de/products/los-pirineos-bourbon-copy",
     "price": 16.4
+   },
+   {
+    "store": "Five Elephant",
+    "city": "Berlin",
+    "favorite": false,
+    "title": "PERU Abel Candia – Filter",
+    "roaster": "",
+    "url": "https://fiveelephant.com/products/ethiopia-gatta-daye-bensa-filter-copy-1",
+    "price": 20.47
    },
    {
     "store": "Roast Market",
