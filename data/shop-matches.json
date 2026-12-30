@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:33:07.247Z",
+ "updated": "2026-12-30T12:51:51.462Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
@@ -39,7 +39,7 @@
   },
   "Five Elephant": {
    "ok": true,
-   "products": 118
+   "products": 119
   },
   "Public Coffee Roasters": {
    "ok": true,
@@ -67,7 +67,7 @@
   },
   "Roast Market": {
    "ok": true,
-   "products": 3548
+   "products": 3561
   },
   "Honest & Rare": {
    "ok": true,
@@ -497,7 +497,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.12
+    "price": 15.04
    },
    {
     "store": "Roast Market",
@@ -616,7 +616,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.12
+    "price": 15.04
    },
    {
     "store": "Roast Market",
