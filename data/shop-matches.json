@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:51:51.462Z",
+ "updated": "2026-12-31T13:08:11.310Z",
  "shops": {
   "DAK Coffee Roasters": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "19grams": {
    "ok": true,
-   "products": 156
+   "products": 157
   },
   "Higher Coffee Roastery": {
    "ok": true,
@@ -35,15 +35,15 @@
   },
   "The Barn": {
    "ok": true,
-   "products": 101
+   "products": 98
   },
   "Five Elephant": {
    "ok": true,
-   "products": 119
+   "products": 118
   },
   "Public Coffee Roasters": {
    "ok": true,
-   "products": 47
+   "products": 45
   },
   "Man Versus Machine": {
    "ok": false,
@@ -67,7 +67,7 @@
   },
   "Roast Market": {
    "ok": true,
-   "products": 3561
+   "products": 3560
   },
   "Honest & Rare": {
    "ok": true,
@@ -110,7 +110,7 @@
     "title": "Gatta Anaerobic Washed - Äthiopien Filter",
     "roaster": "",
     "url": "https://19grams.coffee/products/gatta-anaerobic-washed-athiopien-filter",
-    "price": 29
+    "price": 42
    },
    {
     "store": "The Barn",
@@ -177,7 +177,7 @@
     "title": "Life After The Party - Neujahrs Kaffee",
     "roaster": "",
     "url": "https://19grams.coffee/products/life-after-the-party-neujahrs-kaffee",
-    "price": 18
+    "price": 25
    },
    {
     "store": "CULTD Coffee Unlimited",
@@ -222,7 +222,16 @@
     "title": "KENYA Gondo AA – Espresso",
     "roaster": "",
     "url": "https://fiveelephant.com/products/kenya-gondo-aa-espresso",
-    "price": 16.36
+    "price": 279.9
+   },
+   {
+    "store": "Public Coffee Roasters",
+    "city": "Berlin",
+    "favorite": false,
+    "title": "Kangocho Filterkaffee – Limited Edition",
+    "roaster": "",
+    "url": "https://publiccoffeeroasters.com/products/filterkaffee-kongocho-250g",
+    "price": 15.2
    },
    {
     "store": "Elbgold",
@@ -305,16 +314,16 @@
     "title": "Hachi - Kolumbien Filter",
     "roaster": "",
     "url": "https://19grams.coffee/products/hachi-kolumbien-filter",
-    "price": 29
+    "price": 42
    },
    {
     "store": "19grams",
     "city": "Berlin",
     "favorite": false,
-    "title": "Endless Summer - Classic Espresso",
+    "title": "El Rincon Geisha - Kolumbien Filter",
     "roaster": "",
-    "url": "https://19grams.coffee/products/endless-summer-classic-espresso",
-    "price": 12
+    "url": "https://19grams.coffee/products/el-rincon-geisha-kolumbien-filter",
+    "price": 39
    },
    {
     "store": "CULTD Coffee Unlimited",
@@ -376,7 +385,7 @@
     "favorite": false,
     "title": "Filterkaffee Huila",
     "roaster": "",
-    "url": "https://publiccoffeeroasters.com/produkt/filterkaffee-huila/",
+    "url": "https://publiccoffeeroasters.com/products/filterkaffee-huila-250g",
     "price": 10.3
    },
    {
@@ -452,7 +461,7 @@
     "title": "Fazenda Guariroba - Brasilien Filter",
     "roaster": "",
     "url": "https://19grams.coffee/products/fazenda-guariroba-brasilien-filter",
-    "price": 29
+    "price": 42
    },
    {
     "store": "19grams",
@@ -461,7 +470,7 @@
     "title": "Copacabana Brasilien Espresso",
     "roaster": "",
     "url": "https://19grams.coffee/products/copacabana-brasilien-espresso",
-    "price": 11
+    "price": 15
    },
    {
     "store": "CULTD Coffee Unlimited",
@@ -497,7 +506,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.04
+    "price": 13.9
    },
    {
     "store": "Roast Market",
@@ -616,7 +625,7 @@
     "title": "Winterglow - Guatemala / Brasilien",
     "roaster": "",
     "url": "https://www.hoppenworth-ploch.de/products/winterglow-costa-rica-brasilien",
-    "price": 15.04
+    "price": 13.9
    },
    {
     "store": "Roast Market",
@@ -726,6 +735,24 @@
     "price": 16.4
    },
    {
+    "store": "Public Coffee Roasters",
+    "city": "Berlin",
+    "favorite": false,
+    "title": "Filterkaffee Orang Utan",
+    "roaster": "",
+    "url": "https://publiccoffeeroasters.com/products/filterkaffee-orang-utan-250g",
+    "price": 11.3
+   },
+   {
+    "store": "Public Coffee Roasters",
+    "city": "Berlin",
+    "favorite": false,
+    "title": "Espresso Orang Utan",
+    "roaster": "",
+    "url": "https://publiccoffeeroasters.com/products/orangutan-espresso",
+    "price": 11.3
+   },
+   {
     "store": "Roast Market",
     "city": "Germany",
     "favorite": false,
@@ -808,7 +835,7 @@
     "title": "Wilder Garcia - Peru Filter",
     "roaster": "",
     "url": "https://19grams.coffee/products/wilder-garcia-peru-filter",
-    "price": 40
+    "price": 57
    },
    {
     "store": "Higher Coffee Roastery",
@@ -854,6 +881,15 @@
     "roaster": "",
     "url": "https://fiveelephant.com/products/ethiopia-gatta-daye-bensa-filter-copy-1",
     "price": 20.47
+   },
+   {
+    "store": "Public Coffee Roasters",
+    "city": "Berlin",
+    "favorite": false,
+    "title": "Filterkaffee La Paz BIO",
+    "roaster": "",
+    "url": "https://publiccoffeeroasters.com/products/la-paz",
+    "price": 11.3
    },
    {
     "store": "Roast Market",
@@ -928,24 +964,6 @@
     "roaster": "",
     "url": "https://fiveelephant.com/products/house-espresso-coffee",
     "price": 11.68
-   },
-   {
-    "store": "Public Coffee Roasters",
-    "city": "Berlin",
-    "favorite": false,
-    "title": "Espresso Blend Moonlight",
-    "roaster": "",
-    "url": "https://publiccoffeeroasters.com/produkt/espresso-blend-moonlight/",
-    "price": 10.2
-   },
-   {
-    "store": "Public Coffee Roasters",
-    "city": "Berlin",
-    "favorite": false,
-    "title": "Espresso Blend Black Pearl",
-    "roaster": "",
-    "url": "https://publiccoffeeroasters.com/produkt/espresso-blend-black-pearl/",
-    "price": 10.2
    },
    {
     "store": "Roast Market",
